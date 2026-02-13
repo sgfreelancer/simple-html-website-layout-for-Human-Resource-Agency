@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elite HR Agency</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #00509e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: #f4f4f4;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .service-box {
+            background: #e6f0ff;
+            margin: 15px;
+            padding: 20px;
+            width: 250px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 768px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Elite HR Agency</h1>
+    <p>Your Partner in Talent & Workforce Solutions</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Services</a>
+    <a href="#">Jobs</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Connecting Talent with Opportunity</h2>
+    <p>We help companies find the right talent and job seekers find the right career path.</p>
+</section>
+
+<section class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Recruitment</h3>
+            <p>Permanent and temporary staffing solutions.</p>
+        </div>
+        <div class="service-box">
+            <h3>Payroll Management</h3>
+            <p>Accurate and compliant payroll processing.</p>
+        </div>
+        <div class="service-box">
+            <h3>HR Consulting</h3>
+            <p>Professional HR advisory and compliance support.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#f4f4f4;">
+    <h2>Contact Us</h2>
+    <p>Email: info@elitehr.com</p>
+    <p>Phone: +91 98765 43210</p>
+</section>
+
+<footer>
+    <p>© 2026 Elite HR Agency | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
